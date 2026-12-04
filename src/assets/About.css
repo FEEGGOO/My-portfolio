@@ -1,3 +1,167 @@
-.about-portfolio {
+/*.about-portfolio {
   background-color: #7030c3;  
+}
+*/
+
+/* ABOUT SECTION */
+
+.about-section {
+  background: #222a34;
+  color: #f4f6fa;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.about-header {
+  margin-bottom: 48px;
+}
+
+.about-header .section-kicker {
+  margin-bottom: 22px;
+}
+
+.about-header h2 {
+  margin: 0;
+  max-width: 750px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(38px, 4.5vw, 54px);
+  font-weight: 600;
+  line-height: 1.16;
+  letter-spacing: -2px;
+}
+
+.about-header h2 span {
+  color: #8ba8ff;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 9%;
+  align-items: stretch;
+}
+
+.about-copy {
+  max-width: 600px;
+  padding-top: 5px;
+}
+
+.about-copy p {
+  margin-bottom: 20px;
+  font-size: 13px;
+  line-height: 2;
+  color: #aeb8c5;
+}
+
+.about-copy .lead-copy {
+  font-size: 16px;
+  line-height: 1.85;
+  color: #edf0f5;
+}
+
+.about-panel {
+  padding: 12px 25px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 5px;
+}
+
+.about-detail {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  padding: 23px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.detail-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(71, 124, 245, 0.13);
+  border: 1px solid rgba(139, 168, 255, 0.2);
+  border-radius: 4px;
+  color: #91aaff;
+  font-size: 19px;
+}
+
+.about-detail div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.detail-label {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #8ba8ff;
+  font-weight: 700;
+}
+
+.about-detail strong {
+  font-size: 14px;
+  color: #f3f5f8;
+}
+
+.about-detail small {
+  font-size: 11px;
+  color: #a5afbd;
+}
+
+.about-note {
+  padding: 22px 0 13px;
+  color: #c5cfdd;
+  font-size: 12px;
+  line-height: 1.8;
+  font-style: italic;
+}
+
+.underlined-link {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 12px;
+  color: #91aaff;
+  text-decoration: none;
+  font-size: 13px;
+  border-bottom: 1px solid #91aaff;
+  padding-bottom: 6px;
+}
+
+.underlined-link:hover {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 720px) {
+  .about-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .about-header {
+    margin-bottom: 30px;
+  }
+
+  .about-header h2 {
+    font-size: 37px;
+    letter-spacing: -1px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-panel {
+    padding: 10px 18px;
+  }
+
+  .about-detail {
+    padding: 19px 0;
+  }
 }
