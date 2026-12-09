@@ -7,11 +7,10 @@ export default defineConfig({
   base: "/My-portfolio/"
 })
 */
-
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/My-portfolio/",
+  base: process.env.VERCEL ? "/" : "/My-portfolio/",
 });
